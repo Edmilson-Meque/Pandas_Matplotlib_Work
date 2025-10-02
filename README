@@ -1,0 +1,12 @@
+# Data Analysis with Pandas and Visualization with Matplotlib
+
+## Objective
+Analyze sample data using Pandas and visualize results with Matplotlib.
+
+## Files
+- `data_analysis.py`: Python script with analysis and visualizations
+- `sample_data.csv`: Example dataset
+- `README.md`: Project description
+
+## How to Run
+1. Install dependencies:
