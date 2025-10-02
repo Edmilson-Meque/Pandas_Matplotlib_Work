@@ -10,3 +10,10 @@ Analyze sample data using Pandas and visualize results with Matplotlib.
 
 ## How to Run
 1. Install dependencies:
+2. Run the script:
+
+3. The script will display:
+- Data overview (head, info, describe)
+- Basic analysis results (mean, sum, counts)
+- Visualizations (histogram, bar chart, scatter plot)
+- Simple observations printed in the console
